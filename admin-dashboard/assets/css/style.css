@@ -1,6 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Ubuntu:wght@300;400;500;700&display=swap');
-/* ========== Globals ========== */
+/* ============= Google Fonts ============= */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
 
+/* ========== Globals ========== */
 * {
     margin: 0;
     padding: 0;
@@ -16,9 +17,8 @@ li {
 }
 
 :root {
-    --font: "Jakarta", sans-serif;
+    --font: "Plus Jakarta Sans", sans-serif;
     
-
     --light: #F9F9F9;
     --blue: #3C91E6;
     --white: #fff;

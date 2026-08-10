@@ -1,0 +1,67 @@
+/* ============= Google Fonts ============= */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root {
+    --font: "Plus Jakarta Sans", sans-serif;
+
+    --light: #F9F9F9;
+    --blue: #3C91E6;
+    --white: #fff;
+    --gray: #f5f5f5;
+    --black1: #222;
+    --black2: #999;
+    --light-blue: #cfe8ff;
+    --grey: #eee;
+    --dark: #342e37;
+    --dark-grey: #aaaaaa;
+    --red: #db504a;
+    --yellow: #ffce26;
+    --light-yellow: #fff2c6;
+    --orange: #fd7328;
+    --light-orange: #ffe0de;
+}
+
+*, html {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #3C91E6;
+}
+
+nav {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 2rem;
+}
+nav ul li a {
+    text-decoration: none;
+    font-family: var(--font);
+    color: #191919;
+    font-weight: 600;
+    padding: 8px 0;
+    transition: all;
+    transition-duration: 350ms;
+    border-bottom: 1px solid rgba(0, 0, 0, 0);
+}
+
+nav div img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+nav ul li a:hover {
+    border-bottom: 1px solid black;
+    color: var(--dark-grey);
+}
